@@ -75,7 +75,7 @@ public class HW18Main {
             throw new NullPointerException("String is null");
         }
         if (s.isBlank() == true) {
-            throw new Exception("String is empty or blank");
+            throw new Exception("String is blank");
         }
 
         try {
