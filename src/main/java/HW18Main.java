@@ -41,10 +41,10 @@ public class HW18Main {
             throw new NullPointerException("String s2 is null");
         }
         if (s1.isBlank() == true) {
-            throw new Exception("String s1 is empty or blank");
+            throw new Exception("String s1 is blank");
         }
         if (s2.isBlank() == true) {
-            throw new Exception("String s2 is empty or blank");
+            throw new Exception("String s2 is blank");
         }
 
         try {
